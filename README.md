@@ -2,6 +2,12 @@
 
 Workspace Motion is an animated workspace switcher for the GNOME Shell top bar. Put it beside the clock, at either edge, or in the center and move the clock to a different spot.
 
+## Demo
+
+[![Warp animates across four GNOME workspaces](./workspace-motion-demo.gif)](./workspace-motion-demo.mp4)
+
+[Watch the original MP4](./workspace-motion-demo.mp4)
+
 ## Animations
 
 | Effect | What happens when you switch workspaces |
