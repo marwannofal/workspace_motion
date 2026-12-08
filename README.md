@@ -4,7 +4,7 @@ Workspace Motion is an animated workspace switcher for the GNOME Shell top bar. 
 
 ## Demo
 
-[![Warp animates across four GNOME workspaces](./workspace-motion-demo.gif)](./workspace-motion-demo.mp4)
+![Workspace Motion shows the Tide, Warp, Spark, and Pixel Forge animations, all five marker styles, and seven top-bar placements](./workspace-motion-demo.gif)
 
 ## Animations
 
